@@ -5,6 +5,9 @@ All notable changes to **קוביאות (Kubiyot)** will be documented here.
 Format: `[version] YYYY-MM-DD — description`
 
 ---
+
+## [0.40.0] 2026-06-05 - All participants get the same letters
+
 ## [0.39.0] 2026-05-05 — improve rules box: accurate wording, joker tile icons, letter bank bullet
 
 - Rewrote all five rule bullets with accurate game mechanics (category selection, round wins)

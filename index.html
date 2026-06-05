@@ -911,7 +911,7 @@
 </div>
 
 <script>
-const VERSION = '0.39.0';
+const VERSION = '0.40.0';
 document.getElementById('header-version').textContent = 'v' + VERSION;
 
 // ══════════════════════════════════════════════
@@ -1168,7 +1168,9 @@ function nextRound() {
   const pool = shuffle([...LETTER_POOL]);
   const debugParam = new URLSearchParams(location.search).get('tiles');
   state.playerTiles = debugParam ? [...debugParam].slice(0, 8) : drawHand(pool, state.round);
-  state.cpuTiles    = drawHand(pool, state.round);
+  //state.cpuTiles    = drawHand(pool, state.round);
+  // CPU player will get the same letters:
+  state.cpuTiles = Array.from(state.playerTiles);
   state.selectedIndices = [];
 
   // Pick category (avoid repeats if possible)
